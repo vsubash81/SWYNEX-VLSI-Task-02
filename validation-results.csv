@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+V01,Normal input (T08: reset=0 enable=1 input_a=1 input_b=1),1,1,PASS,"Reference-model check against supplied practice-data.csv; expected_output=1"
+V02,Missing input_a represented by X in simulation,X,X,PASS,"Four-state simulation expectation; testbench checks output with case inequality"
+V03,Constraint violation: input_b=Z in simulation,X,X,PASS,"Four-state simulation expectation; testbench checks unknown propagation; Z is a simulation placeholder, not a physical input"
